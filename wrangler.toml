@@ -2,3 +2,9 @@ name = "jamesx-landscape-website"
 compatibility_date = "2026-04-05"
 main = "worker/index.js"
 assets = { directory = "./" }
+workers_dev = true
+
+routes = [
+  { pattern = "jamesxiang.ca", custom_domain = true },
+  { pattern = "www.jamesxiang.ca", custom_domain = true }
+]
