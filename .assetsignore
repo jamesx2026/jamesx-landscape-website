@@ -9,9 +9,12 @@
 #
 # photos/ (76 MiB) is the full-resolution archive of the published photos and is
 # deliberately KEPT on the CDN - James shares those URLs for print inquiries.
+#
+# worker/ is source code, not site content.
 
 .git
 .github
 .wrangler
 .rebuild
 optimized-new/
+worker/
