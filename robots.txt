@@ -1,0 +1,10 @@
+# jamesxiang.ca - James Xiang Landscape Photography
+# Landscape photography portfolio, Langley BC.
+
+User-agent: *
+Allow: /
+
+# Full-resolution photo archive is not for indexing.
+Disallow: /photos/
+
+Sitemap: https://www.jamesxiang.ca/sitemap.xml

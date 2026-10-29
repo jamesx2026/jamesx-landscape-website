@@ -26,7 +26,7 @@
       const slide = document.createElement('div');
       slide.className = 'hero-slide' + (i === 0 ? ' active' : '');
       const img = document.createElement('img');
-      img.src = `optimized/${photo}`;
+      img.src = `/optimized/${photo}`;
       img.alt = 'James Xiang Landscape Photography';
       img.loading = i === 0 ? 'eager' : 'lazy';
       slide.appendChild(img);
@@ -114,7 +114,7 @@
   }
 
   function showLightboxImage() {
-    lbImg.src = `optimized/${ALL_PHOTOS[lbCurrent]}`;
+    lbImg.src = `/optimized/${ALL_PHOTOS[lbCurrent]}`;
     lbCounter.textContent = `${lbCurrent + 1} / ${ALL_PHOTOS.length}`;
     lbPrev.style.display = lbCurrent === 0 ? 'none' : '';
     lbNext.style.display = lbCurrent === ALL_PHOTOS.length - 1 ? 'none' : '';
@@ -216,13 +216,14 @@
       const data = {
         name: form.querySelector('#name').value,
         email: form.querySelector('#email').value,
+        subject: form.querySelector('#subject').value,
         message: form.querySelector('#message').value,
       };
 
       try {
         const res = await fetch(form.action || '/api/contact', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
           body: JSON.stringify(data),
         });
 

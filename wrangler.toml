@@ -1,7 +1,14 @@
 name = "jamesx-landscape-website"
 compatibility_date = "2026-04-05"
 main = "worker/index.js"
-assets = { directory = "./" }
+
+[assets]
+directory = "./"
+# Serve 404.html with a real 404 status for any unmatched path.
+not_found_handling = "404-page"
+# /about serves about.html directly; no redirect hop.
+html_handling = "auto-trailing-slash"
+
 workers_dev = true
 
 routes = [
