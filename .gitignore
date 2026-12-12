@@ -4,3 +4,4 @@ optimized-old/
 node_modules/
 *.log
 .DS_Store
+.wrangler/
