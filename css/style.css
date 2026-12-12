@@ -759,7 +759,9 @@ ul { list-style: none; }
     padding: 40px 24px;
   }
 
-  .hero-dots { right: 24px; bottom: 20px; }
+  .hero-dots { left: 0; right: 0; bottom: 20px; justify-content: center; gap: 6px; }
+  .hero-dot { width: 20px; }
+  .hero-dot.active { width: 32px; }
 
   .lightbox-prev { left: 8px; }
   .lightbox-next { right: 8px; }
