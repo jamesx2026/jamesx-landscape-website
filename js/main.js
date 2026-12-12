@@ -26,7 +26,7 @@
       const slide = document.createElement('div');
       slide.className = 'hero-slide' + (i === 0 ? ' active' : '');
       const img = document.createElement('img');
-      img.src = `/optimized/${photo}`;
+      img.src = `/img/w2048/${photo.replace(/\.jpg$/, '.webp')}`;
       img.alt = 'James Xiang Landscape Photography';
       img.loading = i === 0 ? 'eager' : 'lazy';
       slide.appendChild(img);
@@ -114,7 +114,7 @@
   }
 
   function showLightboxImage() {
-    lbImg.src = `/optimized/${ALL_PHOTOS[lbCurrent]}`;
+    lbImg.src = `/img/w2048/${ALL_PHOTOS[lbCurrent].replace(/\.jpg$/, '.webp')}`;
     lbCounter.textContent = `${lbCurrent + 1} / ${ALL_PHOTOS.length}`;
     lbPrev.style.display = lbCurrent === 0 ? 'none' : '';
     lbNext.style.display = lbCurrent === ALL_PHOTOS.length - 1 ? 'none' : '';
@@ -146,7 +146,12 @@
   // Attach to gallery items
   function initGallery() {
     const items = document.querySelectorAll('.gallery-item');
+    if (!lightbox) return;
     items.forEach((item, i) => {
+      // Open the photo this tile shows, wherever it sits in the full list
+      const img = item.querySelector('img[data-photo]');
+      const found = img ? ALL_PHOTOS.indexOf(img.dataset.photo + '.jpg') : -1;
+      if (found >= 0) i = found;
       item.addEventListener('click', () => openLightbox(i));
       item.setAttribute('role', 'button');
       item.setAttribute('tabindex', '0');

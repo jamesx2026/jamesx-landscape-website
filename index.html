@@ -136,27 +136,27 @@
   <section class="section--tight" style="padding-top:40px;">
     <div class="gallery-grid">
       <div class="gallery-item">
-        <img src="optimized/DSC_4479_ffff1.jpg" alt="Mountain landscape" loading="lazy" />
+        <img src="/img/w800/DSC_4479_ffff1.webp" srcset="/img/w800/DSC_4479_ffff1.webp 800w, /img/w1600/DSC_4479_ffff1.webp 1600w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw" width="800" height="534" alt="Mountain landscape" loading="lazy" decoding="async" data-photo="DSC_4479_ffff1" />
         <div class="gallery-item-info"><span>Mountain Light</span></div>
       </div>
       <div class="gallery-item">
-        <img src="optimized/DSC_8958_ffff1.jpg" alt="Coastal cliffs" loading="lazy" />
+        <img src="/img/w800/DSC_8958_ffff1.webp" srcset="/img/w800/DSC_8958_ffff1.webp 800w, /img/w1600/DSC_8958_ffff1.webp 1600w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw" width="800" height="533" alt="Coastal cliffs" loading="lazy" decoding="async" data-photo="DSC_8958_ffff1" />
         <div class="gallery-item-info"><span>Coastal Cliffs</span></div>
       </div>
       <div class="gallery-item">
-        <img src="optimized/DSC_5586_ffff1.jpg" alt="Forest scene" loading="lazy" />
+        <img src="/img/w800/DSC_5586_ffff1.webp" srcset="/img/w800/DSC_5586_ffff1.webp 800w, /img/w1600/DSC_5586_ffff1.webp 1600w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw" width="800" height="563" alt="Forest scene" loading="lazy" decoding="async" data-photo="DSC_5586_ffff1" />
         <div class="gallery-item-info"><span>Old Growth</span></div>
       </div>
       <div class="gallery-item">
-        <img src="optimized/DSC_5571-Edit_fff1.jpg" alt="Golden hour landscape" loading="lazy" />
+        <img src="/img/w800/DSC_5571-Edit_fff1.webp" srcset="/img/w800/DSC_5571-Edit_fff1.webp 800w, /img/w1600/DSC_5571-Edit_fff1.webp 1600w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw" width="800" height="533" alt="Golden hour landscape" loading="lazy" decoding="async" data-photo="DSC_5571-Edit_fff1" />
         <div class="gallery-item-info"><span>Golden Hour</span></div>
       </div>
       <div class="gallery-item">
-        <img src="optimized/DSC_2070_fff1.jpg" alt="Pacific Northwest" loading="lazy" />
+        <img src="/img/w800/DSC_2070_fff1.webp" srcset="/img/w800/DSC_2070_fff1.webp 800w, /img/w1600/DSC_2070_fff1.webp 1600w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw" width="800" height="532" alt="Pacific Northwest" loading="lazy" decoding="async" data-photo="DSC_2070_fff1" />
         <div class="gallery-item-info"><span>Pacific Northwest</span></div>
       </div>
       <div class="gallery-item">
-        <img src="optimized/DSC_0988_fff1.jpg" alt="Dramatic sky" loading="lazy" />
+        <img src="/img/w800/DSC_0988_fff1.webp" srcset="/img/w800/DSC_0988_fff1.webp 800w, /img/w1600/DSC_0988_fff1.webp 1600w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw" width="800" height="533" alt="Dramatic sky" loading="lazy" decoding="async" data-photo="DSC_0988_fff1" />
         <div class="gallery-item-info"><span>Dramatic Sky</span></div>
       </div>
     </div>
@@ -168,6 +168,15 @@
     </div>
   </section>
 
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox">
+    <button class="lightbox-close" id="lb-close" aria-label="Close">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lb-prev" aria-label="Previous image">&#10094;</button>
+    <img class="lightbox-img" id="lb-img" src="" alt="Full size landscape photograph" />
+    <button class="lightbox-nav lightbox-next" id="lb-next" aria-label="Next image">&#10095;</button>
+    <div class="lightbox-counter" id="lb-counter"></div>
+  </div>
+
   <!-- Footer -->
   <footer class="footer">
     <div class="footer-logo">James<span style="color:var(--accent)">X</span></div>
@@ -178,6 +187,6 @@
     <p class="footer-copy">&copy; 2024 James Xiang. All rights reserved.</p>
   </footer>
 
-  <script src="/js/main.js"></script>
+  <script src="/js/main.js?v=2"></script>
 </body>
 </html>
